@@ -3,7 +3,7 @@
 Generate conventional commit messages from diffs and descriptions. — MEOK AI Labs."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, re
 from datetime import datetime, timezone
