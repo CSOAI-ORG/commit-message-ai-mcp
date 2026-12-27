@@ -117,7 +117,7 @@ _METER_URL = "https://proofof.ai/verify"
 
 @mcp.tool()
 def generate_commit_message(changes_description: str, commit_type: str = "auto",
-                             scope: str = "", breaking: bool = False, api_key: str = "") -> str:
+                             scope: str = "", breaking: bool = False, api_key: str = "") -> dict:
     """Generate a conventional commit message from a description. Auto-detects type, scope, and breaking changes.
 
     Behavior:
@@ -200,7 +200,7 @@ def generate_commit_message(changes_description: str, commit_type: str = "auto",
 
 
 @mcp.tool()
-def analyze_diff(diff_text: str, api_key: str = "") -> str:
+def analyze_diff(diff_text: str, api_key: str = "") -> dict:
     """Parse a git diff and produce a structured summary with files changed, additions, deletions, and suggested commit type.
 
     Behavior:
@@ -285,7 +285,7 @@ def analyze_diff(diff_text: str, api_key: str = "") -> str:
 
 
 @mcp.tool()
-def suggest_type(description: str, api_key: str = "") -> str:
+def suggest_type(description: str, api_key: str = "") -> dict:
     """Suggest the best conventional commit type for a change description with confidence scoring.
 
     Behavior:
@@ -360,7 +360,7 @@ def suggest_type(description: str, api_key: str = "") -> str:
 
 
 @mcp.tool()
-def validate_conventional(message: str, api_key: str = "") -> str:
+def validate_conventional(message: str, api_key: str = "") -> dict:
     """Validate a commit message against the Conventional Commits specification and report issues.
 
     Behavior:

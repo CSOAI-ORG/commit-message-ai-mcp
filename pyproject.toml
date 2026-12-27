@@ -9,7 +9,7 @@ description = "AI-powered commit message ai MCP server for agents. Supports gene
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [{name = "MEOK AI Labs", email = "nicholas@meok.ai"}]
-dependencies = ["mcp>=1.0.0"]
+dependencies = ["mcp>=1.0.0,<2"]
 keywords = ["mcp", "ai", "meok", "commit", "message"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -21,8 +21,7 @@ classifiers = [
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/commit-message-ai-mcp"
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["server.py", "auth_middleware.py"]
+packages = ["commit_message_ai_mcp"]
 
 [project.scripts]
 commit-message-ai-mcp = "commit_message_ai_mcp.server:main"
